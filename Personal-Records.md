@@ -37,5 +37,5 @@
 |12x12 Sweet|20.02|30|
 |6x6 Bitter|2.03|33|
 |9x9 Bitter|9.67|49|
-|12x12 Bitter|15.17|55|
+|12x12 Bitter|15.17|56|
 |9x9 Extra Bitter|-11.49|158|
