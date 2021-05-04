@@ -3,9 +3,11 @@
 ### Arbiter
 |mode|time|nftime|bvs|nfbvs|stnb|nfstnb|
 |:-:|-:|-:|-:|-:|-:|-:|
-|beg|0.71|0.71|8.558|6.730|232|186|
+|beg|0.71*|0.71|8.558|6.730|232|186|
 |int|9.47|9.47|5.014|4.901|128|128|
 |exp|37.65|37.65|4.315|4.256|130|127|
+
+*I have 0.32(lucky) on 3 bv.
 
 ### Minesweeper GO
 |mode|fltime|nftime|flbvs|nfbvs|flrqp|nfrqp|flioe|nfioe|
