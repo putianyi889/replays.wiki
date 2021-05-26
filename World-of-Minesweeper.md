@@ -8,6 +8,7 @@
 |328986|Efficiency|1|0:03:56|
 |340724|Efficiency|2|0:06:28|
 |331041|Efficiency|5|0:29:01|
+|331041|Efficiency|8|0:54:36|
 |342727|Endurance|1|0:13:35|
 |327214|Hardcore|1|0:12:12|
 |328390|Hardcore|2|0:12:38|
